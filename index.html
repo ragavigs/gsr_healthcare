@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSR HealthCare+ | Doctor Appointments</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- CANVAS BACKGROUND -->
+<canvas id="bgCanvas"></canvas>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="mainNavbar">
+    <div class="nav-container">
+        <div class="logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+            <i class="fas fa-heartbeat"></i>
+            <span>GSR Health<span class="highlight">Care+</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-login" id="btnLogin">Login</button>
+            <button class="btn-primary" id="btnRegister" style="width:auto">Register</button>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="hero-badge"><div class="dot"></div> Trusted by 10,000+ patients across Chennai</div>
+        <h1>Your Health,<br><span>Our Priority</span></h1>
+        <p>Book appointments with expert doctors instantly. Fast, secure, and hassle-free healthcare at your fingertips.</p>
+        <div class="hero-stats">
+            <div class="stat"><h3>10K+</h3><p>Patients</p></div>
+            <div class="stat"><h3>500+</h3><p>Doctors</p></div>
+            <div class="stat"><h3>50+</h3><p>Specialties</p></div>
+        </div>
+        <div class="hero-btns">
+            <button class="btn-hero" id="btnBookNow"><i class="fas fa-calendar-plus"></i> Book Appointment</button>
+            <button class="btn-hero-outline" onclick="document.getElementById('doctors').scrollIntoView({behavior:'smooth'})"><i class="fas fa-search"></i> Find Doctors</button>
+        </div>
+    </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="section" id="doctors">
+    <div class="section-header">
+        <div class="section-tag">Our Team</div>
+        <h2 class="section-title">Expert Doctors</h2>
+        <p class="section-subtitle">Specialists across cardiology, neurology, pediatrics and more</p>
+    </div>
+    <div class="specialty-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cardiology">Cardiology</button>
+        <button class="filter-btn" data-filter="neurology">Neurology</button>
+        <button class="filter-btn" data-filter="pediatrics">Pediatrics</button>
+    </div>
+    <div class="doctors-grid" id="doctorsGrid"></div>
+</section>
+
+<!-- SERVICES -->
+<div class="services-section">
+    <section class="section" id="services">
+        <div class="section-header">
+            <div class="section-tag">What We Offer</div>
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive healthcare solutions under one roof</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+                <h3>General Checkup</h3>
+                <p>Comprehensive health examinations by certified doctors</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-x-ray"></i></div>
+                <h3>Diagnostics</h3>
+                <p>Advanced imaging, lab tests, and health screenings</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                <h3>Emergency Care</h3>
+                <p>24/7 emergency services with rapid response teams</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-procedures"></i></div>
+                <h3>Surgery</h3>
+                <p>Modern surgical facilities with expert surgeons</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-video"></i></div>
+                <h3>Telemedicine</h3>
+                <p>Consult doctors online from the comfort of home</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-pills"></i></div>
+                <h3>Pharmacy</h3>
+                <p>In-house pharmacy with home delivery options</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <div class="section-header">
+        <div class="section-tag">Reach Us</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">We'd love to hear from you. Drop us a message anytime.</p>
+    </div>
+    <div class="contact-grid">
+        <div class="contact-info">
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div><h4>Address</h4><p>123 Medical Plaza, Chennai 600004</p></div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div><h4>Phone</h4><p>+91 82635 72839</p></div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div><h4>Email</h4><p>support@gsrhealthcare.com</p></div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                <div><h4>Working Hours</h4><p>Mon–Sat: 8:00 AM – 9:00 PM</p></div>
+            </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label>Subject</label>
+                <select>
+                    <option>General Inquiry</option>
+                    <option>Appointment Help</option>
+                    <option>Billing</option>
+                    <option>Feedback</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Message</label>
+                <textarea rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%;padding:0.85rem">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <div class="logo" style="margin-bottom:0.5rem">
+                <i class="fas fa-heartbeat"></i>
+                <span>GSR Health<span class="highlight">Care+</span></span>
+            </div>
+            <p>Providing quality healthcare services to the community since 2018. Your health is our mission.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+            <h4>Services</h4>
+            <a href="#services">General Checkup</a>
+            <a href="#services">Diagnostics</a>
+            <a href="#services">Emergency Care</a>
+            <a href="#services">Surgery</a>
+        </div>
+        <div class="footer-col">
+            <h4>Legal</h4>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2025 GSR HealthCare+. All rights reserved.</span>
+        <span>Made with <i class="fas fa-heart" style="color:var(--accent)"></i> in Chennai</span>
+    </div>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <div class="modal-close" id="closeLogin">&times;</div>
+        <h2>Welcome Back</h2>
+        <p class="modal-sub">Sign in to manage your appointments</p>
+        <div class="tabs">
+            <button class="tab active" data-role="patient">Patient</button>
+            <button class="tab" data-role="doctor">Doctor</button>
+            <button class="tab" data-role="admin">Admin</button>
+        </div>
+        <form id="loginForm">
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" class="btn-primary" style="padding:0.85rem;margin-top:0.5rem">Login</button>
+            <p class="switch-link">Don't have an account? <a href="#" id="switchToRegister">Register</a></p>
+        </form>
+    </div>
+</div>
+
+<!-- REGISTER MODAL -->
+<div class="modal" id="registerModal">
+    <div class="modal-content">
+        <div class="modal-close" id="closeRegister">&times;</div>
+        <h2>Create Account</h2>
+        <p class="modal-sub">Join thousands of patients managing their health</p>
+        <form id="registerForm">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your phone number" required>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Create a password" required>
+            </div>
+            <button type="submit" class="btn-primary" style="padding:0.85rem;margin-top:0.5rem">Create Account</button>
+            <p class="switch-link">Already registered? <a href="#" id="switchToLogin">Login</a></p>
+        </form>
+    </div>
+</div>
+
+<!-- BOOKING MODAL -->
+<div class="modal booking-modal" id="bookingModal">
+    <div class="modal-content">
+        <div class="modal-close" id="closeBooking">&times;</div>
+        <h2>Book Appointment</h2>
+        <p class="modal-sub">Select a date and time that works for you</p>
+        <div class="doctor-mini" id="bookingDoctorInfo"></div>
+        <form id="bookingForm">
+            <div class="form-group">
+                <label>Appointment Date</label>
+                <input type="date" id="aptDate" required>
+            </div>
+            <div class="form-group">
+                <label>Select Time Slot</label>
+                <div class="time-slots" id="timeSlots"></div>
+            </div>
+            <div class="form-group">
+                <label>Reason for Visit</label>
+                <select id="visitReason">
+                    <option>Routine Check-up</option>
+                    <option>Follow-up</option>
+                    <option>Consultation</option>
+                    <option>Emergency</option>
+                    <option>Lab Results Review</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Additional Notes</label>
+                <textarea rows="2" id="aptNotes" placeholder="Any specific concerns or notes..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="padding:0.85rem;margin-top:0.5rem"><i class="fas fa-calendar-check"></i> Confirm Booking</button>
+        </form>
+    </div>
+</div>
+
+<!-- DRAWING / CANVAS MODAL -->
+<div class="modal draw-modal" id="drawModal">
+    <div class="modal-content">
+        <div class="modal-close" id="closeDraw">&times;</div>
+        <h2>Medical Sketch Pad</h2>
+        <p class="modal-sub">Draw symptoms, body maps, or anatomy sketches for your doctor</p>
+        <div class="canvas-toolbar">
+            <div style="display:flex;gap:0.4rem">
+                <button class="tool-btn active" id="toolPen" title="Pen"><i class="fas fa-pen"></i></button>
+                <button class="tool-btn" id="toolEraser" title="Eraser"><i class="fas fa-eraser"></i></button>
+                <button class="tool-btn" id="toolLine" title="Line"><i class="fas fa-minus"></i></button>
+                <button class="tool-btn" id="toolRect" title="Rectangle"><i class="fas fa-square"></i></button>
+                <button class="tool-btn" id="toolCircle" title="Circle"><i class="fas fa-circle"></i></button>
+            </div>
+            <div style="width:1px;height:28px;background:var(--border)"></div>
+            <div class="color-options" id="colorOptions">
+                <div class="color-dot active" style="background:#222" data-color="#222222" title="Black"></div>
+                <div class="color-dot" style="background:#1a6cf5" data-color="#1a6cf5" title="Blue"></div>
+                <div class="color-dot" style="background:#e63946" data-color="#e63946" title="Red"></div>
+                <div class="color-dot" style="background:#2a9d8f" data-color="#2a9d8f" title="Teal"></div>
+                <div class="color-dot" style="background:#f4a261" data-color="#f4a261" title="Orange"></div>
+            </div>
+            <div style="width:1px;height:28px;background:var(--border)"></div>
+            <input type="range" class="size-slider" id="brushSize" min="1" max="30" value="4">
+            <span style="font-size:0.78rem;color:var(--gray)" id="sizeLabel">4px</span>
+        </div>
+        <canvas id="drawingCanvas" width="640" height="360" style="touch-action:none;"></canvas>
+        <div class="canvas-actions">
+            <button class="btn-sm btn-sm-danger" id="clearCanvas"><i class="fas fa-trash"></i> Clear</button>
+            <button class="btn-sm btn-sm-outline" id="undoCanvas"><i class="fas fa-undo"></i> Undo</button>
+            <button class="btn-sm btn-sm-primary" id="saveCanvas"><i class="fas fa-download"></i> Save Image</button>
+        </div>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard" id="dashboard" style="display:none">
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-heartbeat"></i>
+            <span>GSR Health<span class="highlight">Care+</span></span>
+        </div>
+        <div class="sidebar-user" id="sidebarUser"></div>
+        <nav class="sidebar-nav" id="sidebarNav"></nav>
+        <button class="btn-logout" id="btnLogout">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+    </aside>
+    <main class="main-content">
+        <header class="dashboard-header">
+            <h1 id="dashboardTitle">Dashboard</h1>
+            <div class="header-actions">
+                <div class="notif-btn" title="Notifications"><i class="fas fa-bell"></i><div class="notif-badge"></div></div>
+                <button class="btn-sm btn-sm-primary" onclick="openDrawingPad()"><i class="fas fa-pencil-alt"></i> Sketch Pad</button>
+            </div>
+        </header>
+        <div class="dashboard-body" id="dashboardContent"></div>
+    </main>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
